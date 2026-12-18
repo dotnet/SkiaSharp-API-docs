@@ -1,6 +1,6 @@
 # SkiaSharp and HarfBuzzSharp API Docs
 
-This repository contains the XML-based API documentation for [SkiaSharp and HarfBuzzSharp](https://github.com/mono/SkiaSharp).
+This repository contains the XML-based API documentation for [SkiaSharp and HarfBuzzSharp](https://github.com/dotnet/SkiaSharp).
 
 The docs are available online for:
  - [SkiaSharp](https://docs.microsoft.com/dotnet/api/skiasharp)

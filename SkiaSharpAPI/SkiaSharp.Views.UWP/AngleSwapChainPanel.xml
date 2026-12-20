@@ -12,7 +12,7 @@
   <Interfaces />
   <Attributes>
     <Attribute>
-      <AttributeName Language="C#">[WinRT.WinRTExposedType(typeof(WinRT.SkiaSharp_Views_UWPVtableClasses.SkiaSharp_Views_UWP_AngleSwapChainPanelWinRTTypeDetails))]</AttributeName>
+      <AttributeName Language="C#">[WinRT.WinRTExposedType(typeof(WinRT.SkiaSharp_Views_UWPVtableClasses.SkiaSharp_Views_UWP_SKXamlCanvasWinRTTypeDetails))]</AttributeName>
     </Attribute>
     <Attribute>
       <AttributeName Language="C#">[WinRT.WinRTRuntimeClassName("Windows.UI.Xaml.IUIElementOverrides")]</AttributeName>
